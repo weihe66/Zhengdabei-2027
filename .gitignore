@@ -1,0 +1,10 @@
+# 忽略已解压的超50MB原始压缩包（避免GitHub大文件警告或拦截）
+*.zip
+*.rar
+*.7z
+
+# 忽略Office临时锁文件与系统缓存
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
